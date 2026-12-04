@@ -203,23 +203,29 @@ GitHub receives the commit and sends the webhook to Jenkins. Jenkins checks out 
 
 ## 10. Screenshots
 
-The `screenshots/` folder contains the 11 images extracted from the supplied `screenshots.docx`, renamed descriptively:
+| Live Graphene-Grid Website (`:5000`) | AWS EC2 Instances (`ap-south-1a`) |
+| :---: | :---: |
+| ![Live Graphene-Grid Website](screenshots/01-website-homepage-graphene-grid.png) | ![AWS EC2 Instances](screenshots/02-aws-ec2-instances-overview.png) |
 
-| File | What it shows |
-|---|---|
-| `01-website-homepage-graphene-grid.png` | Website homepage shown in browser |
-| `02-aws-ec2-instances-overview.png` | EC2 instances list |
-| `03-aws-security-group-inbound-rules.png` | Security group inbound rules |
-| `04-jenkins-freestyle-job-dashboard.png` | Jenkins Freestyle job page |
-| `05-jenkins-git-source-code-management.png` | Git repository configuration |
-| `06-jenkins-github-webhook-trigger.png` | GitHub webhook build trigger setting |
-| `07-jenkins-docker-build-shell-step.png` | Execute shell build/deploy commands |
-| `08-github-project-repository.png` | GitHub project repository |
-| `09-jenkins-agent-connection-console-log.png` | Jenkins agent connection log |
-| `10-jenkins-matrix-configuration-agent-axis.png` | Matrix configuration agent axis |
-| `11-jenkins-job-general-node-label-restriction.png` | Job general/node-label restriction setting |
+| AWS Security Group (`devops-sg`) | Jenkins Freestyle Job Dashboard |
+| :---: | :---: |
+| ![AWS Security Group](screenshots/03-aws-security-group-inbound-rules.png) | ![Jenkins Freestyle Job](screenshots/04-jenkins-freestyle-job-dashboard.png) |
 
-The images are evidence from the supplied document. Check each screenshot against your final live configuration before using it as proof of a completed step.
+| Jenkins Git Source Code Management | Jenkins GitHub Webhook Trigger |
+| :---: | :---: |
+| ![Jenkins Git SCM](screenshots/05-jenkins-git-source-code-management.png) | ![Jenkins GitHub Trigger](screenshots/06-jenkins-github-webhook-trigger.png) |
+
+| Jenkins Docker Build Shell Step | GitHub Repository (`graphene-grid-website`) |
+| :---: | :---: |
+| ![Jenkins Docker Shell Step](screenshots/07-jenkins-docker-build-shell-step.png) | ![GitHub Repository](screenshots/08-github-project-repository.png) |
+
+| Jenkins Slave Agent Connection Log | Jenkins Matrix Configuration (`Agents`) |
+| :---: | :---: |
+| ![Jenkins Agent Log](screenshots/09-jenkins-agent-connection-console-log.png) | ![Jenkins Matrix Axis](screenshots/10-jenkins-matrix-configuration-agent-axis.png) |
+
+| Jenkins General Node Restriction (`built-in`) | |
+| :---: | :---: |
+| ![Jenkins Node Restriction](screenshots/11-jenkins-job-general-node-label-restriction.png) | |
 
 ## 11. Validation and troubleshooting checklist
 
